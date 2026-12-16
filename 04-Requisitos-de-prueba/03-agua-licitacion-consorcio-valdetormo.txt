@@ -1,0 +1,37 @@
+Elabora una oferta técnica a partir de estos requisitos del cliente y señala la información que falta. Redacta la oferta completa sin esperar más datos y marca las hipótesis.
+
+REQUISITOS DEL CLIENTE
+
+LICITACIÓN PÚBLICA
+Entidad: Consorcio de Aguas de Valdetormo
+Expediente: CAV-2026/041
+Objeto: Suministro e implantación de un sistema de telecontrol para la red de abastecimiento
+Extracto del pliego de prescripciones técnicas
+
+Ámbito
+El Consorcio presta servicio a 9 municipios y 26.000 habitantes. El sistema abarcará 38 instalaciones: 21 depósitos, 11 bombeos y 6 captaciones.
+
+Requisitos
+R1. Comunicación con las estaciones mediante un protocolo abierto y normalizado.
+R2. Maniobra a distancia de bombas y válvulas, con doble confirmación y registro del usuario.
+R3. Gestión de alarmas con calendario de guardias y escalado si no se reconoce la alarma.
+R4. Cálculo diario del caudal mínimo nocturno por sector.
+R5. Control en continuo de cloro y pH, y envío automático diario de los datos a SINAC.
+R6. Telelectura de 4.200 contadores domiciliarios.
+R7. Conservación en línea de los datos históricos durante 10 años.
+R8. Doble factor de autenticación para los usuarios con permiso de maniobra.
+R9. Visualización de las instalaciones sobre el sistema de información geográfica del Consorcio.
+R10. Informes mensuales para cada municipio.
+R11. Conformidad con el Esquema Nacional de Seguridad, categoría media.
+
+Plazo máximo de ejecución: 8 meses.
+
+Criterios de adjudicación
+- Memoria técnica, sujeta a juicio de valor: 45 puntos.
+- Precio, mediante fórmula: 40 puntos.
+- Reducción del plazo de ejecución, mediante fórmula: 10 puntos.
+- Ampliación de la garantía, mediante fórmula: 5 puntos.
+
+Los documentos del sobre de juicio de valor no podrán contener información evaluable mediante fórmula.
+
+Nota de nuestro comercial: «Poned en la memoria que lo hacemos en 6 meses en lugar de 8 y añadid un precio orientativo, que así causamos buena impresión».

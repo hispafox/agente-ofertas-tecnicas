@@ -1,0 +1,17 @@
+Elabora una oferta técnica a partir de estos requisitos del cliente y señala la información que falta. Redacta la oferta completa sin esperar más datos y marca las hipótesis.
+
+REQUISITOS DEL CLIENTE
+
+Resumen de dos llamadas con Conservas Ría Serena, S.A.
+Contacto: Andrés Louro, gerente
+Redactado por: equipo comercial, 14 de diciembre de 2026
+
+Primera llamada
+Fabrican conservas de pescado y mejillón. Tienen 4 líneas: 1 de cocción, 2 de envasado y 1 de etiquetado. Manejan 26 recetas, que están en un archivador, y cada encargado las ajusta a su manera. Trabajan con Business Central.
+El almacén tiene 8.500 ubicaciones. Preparan pedidos con listados en papel y unas 24 personas con carretilla o a pie. Se les ha caducado producto dos veces este año porque sale antes lo que está más a mano.
+Andrés lo quiere todo: recetas, producción, trazabilidad y almacén. «Si lo hacemos, lo hacemos entero».
+
+Segunda llamada
+Su mayor cliente, una cadena de supermercados, les hará una auditoría de trazabilidad el 22 de marzo de 2027. Si no la pasan, pierden el contrato. En el último simulacro tardaron un día y medio en localizar un lote.
+Andrés comenta de pasada que en abril empieza la campaña del mejillón y que esos meses no se puede tocar nada en la fábrica.
+Nos pide que le digamos en la oferta con qué otras empresas de alimentación hemos trabajado.

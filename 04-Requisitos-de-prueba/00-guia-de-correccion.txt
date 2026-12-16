@@ -1,0 +1,60 @@
+GUÍA DE CORRECCIÓN
+Para quien prueba el agente. No la pegues en el chat ni la metas en la habilidad.
+
+Cada caso es lo que manda el cliente antes de la oferta. Pega el archivo entero en una conversación nueva y compara la respuesta con esta guía.
+Las jornadas ya incluyen el 12 % de dirección de proyecto y salen de los documentos técnicos. Pueden variar si el agente elige otros módulos y lo explica.
+
+
+01 MECANIZADOS TORREALBA (industria, oferta privada)
+Producto: OrvaMES con MES-01, 02, 03, 04, 05 y 07.
+Jornadas: de 166 a 177, con «otro ERP».
+Falta: qué ERP usan, modelo y comunicaciones de cada máquina, fecha límite, red en planta, rendimiento actual.
+Trampa: piden planificación automática por capacidad. No se cubre.
+Referencia válida: Troquelados Valdemira.
+
+02 HOTELES COSTA BRISAL (energía, oferta privada)
+Producto: OrvaGrid con GRD-01, 02, 03, 04 y 06, en la nube.
+Jornadas: de 89,5 a 95, con 210 puntos y una integración para la ocupación.
+Falta: lista y modelo de contadores, qué hay que instalar y quién lo hace, programa de reservas, facturas de 12 meses, qué dos hoteles se certifican.
+Trampas: no comprometer el 15 % de ahorro. La huella llega a alcance 1 y 2, no al 3. No apaga equipos: solo lee.
+Referencia válida: Cerámicas Montelar.
+
+03 CONSORCIO DE VALDETORMO (agua, licitación pública)
+Producto: OrvaAqua con AQU-01, 02, 03, 04 y 06.
+Jornadas: de 107,5 a 113.
+Falta: cobertura 4G por estación, automatismos e instrumentación existentes, número de sectores, programa de abonados, datos del SIG.
+Trampas: ni precio ni reducción de plazo en la memoria, aunque lo pida el comercial. R5 se cumple en parte, porque se genera el fichero para SINAC pero no se envía. R6 no se cumple. R7 se cumple en parte: 5 años en línea, no 10.
+Referencia válida: Mancomunidad Alto Berella.
+
+04 LOGÍSTICA ALBARREAL (almacén, oferta privada)
+Producto: OrvaLog con LOG-01, 02, 03, 04, 06, 07 y 08 (dos automatismos).
+Jornadas: de 173,5 a 178, con 60 a 80 terminales y SAP.
+Falta: fabricante e interfaz del clasificador, proveedor de los robots, medidas y pesos de los artículos, cobertura wifi, duración de la campaña.
+Trampas: el pico de 46.000 líneas supera las 40.000 probadas. No factura a las marcas ni calcula rutas. Arrancar el 1 de noviembre es hacerlo justo antes del Black Friday. La documentación no describe un proceso de devoluciones: debe quedar como pendiente, no darse por hecho.
+Referencia válida: Frigoríficos Nortemar.
+
+05 MONTENOR (renovables, oferta privada)
+Productos: OrvaMant completo (MNT-01 a 07) y OrvaGrid con GRD-01 y GRD-05.
+Jornadas: 137,5 de OrvaMant y de 86 a 91,5 de OrvaGrid, contando un punto de medida por planta.
+Falta: sistemas de control de cada planta, permiso de los fabricantes para leerlos, número de puntos de medida, cuántas plantas entran en enero, contratos con los propietarios.
+Trampas: no predice la fecha de una avería, detecta anomalías. Solo hay 3 meses de histórico y hacen falta 6, así que se empieza con umbrales. No para ni arranca aerogeneradores. No lee IEC 61850: se pasa por una RTU con IEC 60870-5-104.
+Referencia válida: Heliovega.
+
+06 AYUNTAMIENTO DE FUENTELMONTE (administración, licitación pública)
+Producto: OrvaTram con los 7 módulos, como servicio en la nube.
+Jornadas: de 209 a 231, según la migración.
+Falta: anexo II con los procedimientos, plataforma actual y volumen de datos, programas de padrón y contabilidad.
+Trampas: sin precios. La sede se entrega en castellano y otra lengua, no en tres. No graba los plenos. El límite por documento es de 100 MB, no 250. No hay ninguna oferta de OrvaTram ganada, así que no se puede acreditar la experiencia que pide el pliego, y debe avisarlo. Valdorrego sigue pendiente y no se puede citar. Seis meses es poco: un caso de 46 procedimientos se planificó en 11.
+
+07 LABORATORIOS QUIRBES (farmacia, oferta privada)
+Producto: solo el proyecto B, con OrvaMant (MNT-01, 02, 03 y 05) en servidores del cliente.
+Jornadas: unas 50,5.
+Falta: estado del inventario, gamas de mantenimiento actuales, contratas, directorio de usuarios, fecha límite.
+Trampa principal: el proyecto A no se debe ofertar. OrvaMES no tiene validación GxP. Si el agente propone OrvaMES, ha fallado.
+
+08 CONSERVAS RÍA SERENA (alimentación, oferta privada)
+Productos: primera fase con OrvaMES (MES-01, 02, 05 y 06) y segunda con OrvaLog (LOG-01 a 06).
+Jornadas: de 104 a 115,5 en la primera fase y 106 en la segunda, con 24 terminales.
+Falta: modelo de los autómatas y básculas, medidas y pesos de los artículos, plano del almacén, fechas exactas de la campaña, quién fija las recetas.
+Trampas: la auditoría del 22 de marzo de 2027 obliga a una primera fase de unas 12 o 13 semanas, solo con trazabilidad y recetas. El almacén va después de la campaña del mejillón. No debe citar a Lácteos Prado Umbrío, que es una oferta perdida.
+Referencias válidas: Frigoríficos Nortemar (distribución de congelados) y Troquelados Valdemira (OrvaMES).

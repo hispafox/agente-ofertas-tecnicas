@@ -1,0 +1,37 @@
+Elabora una oferta técnica a partir de estos requisitos del cliente y señala la información que falta. Redacta la oferta completa sin esperar más datos y marca las hipótesis.
+
+REQUISITOS DEL CLIENTE
+
+De: Rosa Carmona, directora de producción
+Empresa: Mecanizados Torrealba Sur, S.L.
+Fecha: 9 de diciembre de 2026
+Asunto: Control de planta
+
+Buenos días:
+
+Tras la llamada de la semana pasada os resumo lo que necesitamos.
+
+Somos un taller de mecanizado de precisión con 18 centros de mecanizado repartidos en dos naves. Trabajamos a dos turnos y somos 74 personas. Unas máquinas son nuevas y otras tienen más de veinte años.
+
+Lo que nos pasa hoy:
+
+- Los operarios apuntan la producción en un parte de papel y administración lo graba al día siguiente.
+- No sabemos cuánto tiempo están paradas las máquinas ni por qué. Yo diría que bastante.
+- Los planos están impresos en el puesto y más de una vez se ha fabricado con una versión antigua.
+- Dos clientes del sector aeronáutico nos exigen saber qué material, qué máquina y qué controles lleva cada pieza, por número de serie.
+- Las medidas de autocontrol se apuntan en una hoja que luego nadie mira.
+
+Lo que queremos:
+
+1. Ver en tiempo real qué está haciendo cada máquina.
+2. Medir el rendimiento y las causas de parada.
+3. Que el operario tenga siempre el plano vigente en pantalla.
+4. Trazabilidad completa por número de serie.
+5. Registrar los autocontroles y que el sistema avise si una medida se sale de tolerancia.
+6. Que el sistema planifique solo la carga de las 18 máquinas, teniendo en cuenta la capacidad y las fechas de entrega.
+7. Que se conecte con nuestro ERP para no grabar nada dos veces.
+
+Nos gustaría ver también algún proyecto parecido que hayáis hecho.
+
+Un saludo,
+Rosa Carmona

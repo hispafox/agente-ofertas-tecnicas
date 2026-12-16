@@ -1,0 +1,29 @@
+Elabora una oferta técnica a partir de estos requisitos del cliente y señala la información que falta. Redacta la oferta completa sin esperar más datos y marca las hipótesis.
+
+REQUISITOS DEL CLIENTE
+
+Notas de la reunión con Hoteles Costa Brisal, S.A.
+Fecha: 2 de diciembre de 2026
+Asistentes: Tomás Arregui (director de operaciones), Lidia Pons (responsable de mantenimiento)
+
+Contexto
+- Cadena de 14 hoteles en la costa. 9 abren todo el año y 5 cierran de noviembre a marzo.
+- Gastan unos 5,2 millones de euros al año en electricidad, gas y agua.
+- Cada hotel recibe sus facturas y las paga sin comprobarlas. Creen que algunos tienen contratada más potencia de la que usan.
+- Quieren certificar en ISO 50001 dos hoteles durante 2027 y después el resto.
+
+Qué piden
+1. Leer electricidad, gas y agua de los 14 hoteles desde un solo sitio. Calculan unos 15 puntos de medida por hotel.
+2. Comparar hoteles entre sí, teniendo en cuenta la ocupación de cada uno.
+3. Comprobar las facturas y saber qué potencia deberían contratar.
+4. Avisos cuando un hotel cerrado consume más de lo normal.
+5. Informe mensual por hotel para su director.
+6. Huella de carbono de alcance 1, 2 y 3.
+7. Apagar la climatización de las zonas vacías desde la misma herramienta.
+8. Un compromiso por escrito de que ahorrarán un 15 % el primer año. Tomás insiste mucho en esto.
+
+Otros comentarios
+- Lidia dice que «en casi todos los hoteles hay algún contador instalado», pero no tiene una lista.
+- Prefieren no tener servidores propios.
+- El programa de reservas lo lleva una empresa externa.
+- Quieren recibir la oferta antes de Navidad.

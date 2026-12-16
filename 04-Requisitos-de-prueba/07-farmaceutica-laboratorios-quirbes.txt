@@ -1,0 +1,33 @@
+Elabora una oferta técnica a partir de estos requisitos del cliente y señala la información que falta. Redacta la oferta completa sin esperar más datos y marca las hipótesis.
+
+REQUISITOS DEL CLIENTE
+
+De: Beatriz Salas, directora industrial
+Empresa: Laboratorios Quirbes, S.A.
+Fecha: 10 de diciembre de 2026
+Asunto: Digitalización de la planta de inyectables
+
+Estimados señores:
+
+Fabricamos medicamentos inyectables en una planta con 3 líneas de llenado y 5 de acondicionamiento. Buscamos un proveedor para dos proyectos, que pueden contratarse juntos o por separado.
+
+Proyecto A. Fabricación
+- Sustituir la guía de fabricación en papel por un registro electrónico de lote.
+- Firma electrónica de cada operación crítica por dos personas.
+- Control de pesadas y de recetas con versiones.
+- El sistema debe entregarse validado conforme a 21 CFR Parte 11 y al Anexo 11 de las normas de correcta fabricación, con su documentación de cualificación (IQ, OQ y PQ).
+
+Proyecto B. Mantenimiento de servicios generales
+- Gestión del mantenimiento de climatización de oficinas, calderas, red eléctrica, protección contra incendios y edificios. Son unos 3.200 equipos, todos fuera del área de fabricación.
+- Calendario de inspecciones reglamentarias.
+- Aplicación móvil para los 11 técnicos de mantenimiento.
+- Avisos de avería desde el puesto de cualquier empleado.
+
+Los equipos de producción y sus calibraciones se gestionan con otro sistema y no forman parte de esta petición.
+
+Nuestro departamento de informática exige que las aplicaciones se instalen en nuestros servidores.
+
+Agradeceríamos recibir una única oferta con los dos proyectos.
+
+Atentamente,
+Beatriz Salas

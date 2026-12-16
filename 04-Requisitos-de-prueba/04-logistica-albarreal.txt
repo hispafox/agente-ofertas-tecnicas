@@ -1,0 +1,30 @@
+Elabora una oferta técnica a partir de estos requisitos del cliente y señala la información que falta. Redacta la oferta completa sin esperar más datos y marca las hipótesis.
+
+REQUISITOS DEL CLIENTE
+
+Formulario de solicitud de oferta
+Empresa: Logística Albarreal, S.L.
+Actividad: operador logístico para tiendas de moda en internet
+Contacto: Germán Olea, director de operaciones
+Fecha: 4 de diciembre de 2026
+
+Centro afectado: 1 almacén de 32.000 ubicaciones y 16 muelles.
+Clientes a los que da servicio: 9 marcas, con la mercancía separada por marca.
+Volumen: 14.000 líneas de pedido al día. En la semana de Black Friday llegan a 46.000.
+Terminales: entre 60 y 80, según la temporada.
+ERP: SAP S/4HANA.
+Automatización: un clasificador de paquetes en funcionamiento desde 2021. En 2027 incorporarán robots móviles (AMR), con proveedor por decidir.
+
+Necesidades:
+1. Sustituir el programa actual, que no avisa de los errores de preparación. Calculan 9 errores por cada mil líneas.
+2. Preparación por voz.
+3. Controlar el clasificador actual y los futuros robots.
+4. Devoluciones: reciben un 28 % de lo que envían y hoy tardan 4 días en volver a ponerlo a la venta.
+5. Cita previa para los transportistas.
+6. Inventario sin parar el almacén.
+7. Facturar a cada marca por los servicios prestados: almacenaje, preparación, devoluciones.
+8. Calcular las rutas de reparto de las furgonetas propias.
+
+Fecha de arranque deseada: 1 de noviembre de 2027.
+
+Observaciones: el almacén trabaja de lunes a sábado a dos turnos, y a tres en campaña. «Necesitamos que el sistema aguante el Black Friday sin excusas».

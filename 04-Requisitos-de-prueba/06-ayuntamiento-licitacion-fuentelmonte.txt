@@ -1,0 +1,38 @@
+Elabora una oferta técnica a partir de estos requisitos del cliente y señala la información que falta. Redacta la oferta completa sin esperar más datos y marca las hipótesis.
+
+REQUISITOS DEL CLIENTE
+
+LICITACIÓN PÚBLICA
+Entidad: Ayuntamiento de Fuentelmonte
+Expediente: SEC-2026/109
+Objeto: Plataforma de administración electrónica en modalidad de servicio
+Extracto del pliego de prescripciones técnicas
+
+Datos de la entidad
+12.400 habitantes, 96 empleados municipales, 2 oficinas de registro.
+
+Requisitos
+1. Registro electrónico de entrada y salida, con intercambio de asientos con otras administraciones.
+2. Tramitación de 28 procedimientos, que se relacionan en el anexo II.
+3. Sede electrónica en castellano, valenciano e inglés.
+4. Portafirmas, con firma desde el teléfono móvil.
+5. Notificación electrónica y en papel.
+6. Gestión de plenos y juntas de gobierno, incluida la grabación en vídeo de las sesiones.
+7. Archivo electrónico conforme al Esquema Nacional de Interoperabilidad.
+8. Admisión de documentos de hasta 250 MB por fichero, por los proyectos de urbanismo.
+9. Integración con el padrón y con la contabilidad municipal.
+10. Migración de los datos de la plataforma actual.
+11. Servicio alojado en la Unión Europea y certificado en el Esquema Nacional de Seguridad, categoría media.
+12. Disponibilidad mensual mínima del 99,5 %.
+
+Plazo máximo de implantación: 6 meses.
+
+Criterios sujetos a juicio de valor: 40 puntos
+- Calidad de la solución: 18
+- Plan de migración: 10
+- Plan de formación: 7
+- Devolución del servicio al finalizar el contrato: 5
+
+El pliego pide que se acredite experiencia en al menos un ayuntamiento de más de 10.000 habitantes.
+
+(El anexo II no se ha adjuntado.)

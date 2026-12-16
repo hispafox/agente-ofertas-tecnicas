@@ -38,6 +38,7 @@ Cada uno tiene un documento funcional (qué hace, qué no cubre, qué necesita d
 | `instrucciones-agente.txt` | Texto para el campo «Instrucciones» del agente |
 | `01-Ofertas-anteriores`, `02-Documentacion-funcional`, `03-Documentacion-tecnica` | Los 20 documentos en Word |
 | `markdown` | Los mismos 20 documentos en texto |
+| `04-Requisitos-de-prueba` | 8 peticiones de clientes para probar el agente. Pega cada archivo entero en el chat, en una conversación nueva. `00-guia-de-correccion.txt` dice qué debería detectar en cada una |
 
 ## Cómo montar el agente en Copilot
 

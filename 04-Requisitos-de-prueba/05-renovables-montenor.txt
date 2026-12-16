@@ -1,0 +1,32 @@
+Elabora una oferta técnica a partir de estos requisitos del cliente y señala la información que falta. Redacta la oferta completa sin esperar más datos y marca las hipótesis.
+
+REQUISITOS DEL CLIENTE
+
+De: Elías Robledo, gerente
+Empresa: Servicios Energéticos Montenor, S.L.
+Fecha: 11 de diciembre de 2026
+Asunto: Plataforma para mantenimiento de plantas
+
+Hola:
+
+Nos dedicamos al mantenimiento de plantas renovables de otros propietarios. Ahora mismo llevamos 6 parques eólicos, con 58 aerogeneradores en total, y 5 plantas fotovoltaicas. En enero incorporamos varias más.
+
+Tenemos 34 técnicos en la calle y tres almacenes de repuestos. Los partes se hacen en papel y se pasan a una hoja de cálculo. El inventario ronda los 12.400 equipos, en un Excel por planta, cada uno con sus códigos.
+
+Necesitamos:
+
+- Un programa de mantenimiento con aplicación móvil. En muchos parques no hay cobertura.
+- Planes de preventivo por fabricante y control de las inspecciones legales.
+- Control de repuestos en los tres almacenes.
+- Medir los tiempos de respuesta, porque dos propietarios nos penalizan si tardamos más de 4 horas.
+- Ver en una sola pantalla la producción y las pérdidas de las 11 plantas.
+- Que el sistema nos diga con antelación la fecha en la que va a fallar cada multiplicadora. Instalamos sensores de vibración y temperatura en septiembre y guardan un dato cada 10 minutos.
+- Parar y arrancar aerogeneradores desde nuestra oficina.
+- Leer los datos de las subestaciones, que van con IEC 61850.
+
+Usamos Business Central para compras y facturación.
+
+¿Nos podéis preparar una propuesta? Si encaja, querríamos empezar en febrero.
+
+Gracias,
+Elías Robledo
