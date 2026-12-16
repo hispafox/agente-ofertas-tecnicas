@@ -30,13 +30,32 @@ Cada uno tiene un documento funcional (qué hace, qué no cubre, qué necesita d
 | OrvaLog | Gestión de almacenes | 7.2 |
 | OrvaTram | Tramitación electrónica | 3.5 |
 
-## Cómo usarlo en el agente
+## Qué hay en el repositorio
 
-1. Descarga el repositorio (Code > Download ZIP) y descomprímelo.
-2. Sube al agente los 20 Word de las carpetas `01`, `02` y `03`, o déjalos en una biblioteca de SharePoint y conecta esa biblioteca.
-3. La carpeta `markdown` tiene el mismo contenido en texto. Usa una versión o la otra, no las dos, para que el agente no encuentre todo repetido.
+| Archivo o carpeta | Para qué sirve |
+|---|---|
+| `habilidad-ofertas-tecnicas-orvantia.zip` | Habilidad para el agente, con los 20 documentos dentro |
+| `instrucciones-agente.txt` | Texto para el campo «Instrucciones» del agente |
+| `01-Ofertas-anteriores`, `02-Documentacion-funcional`, `03-Documentacion-tecnica` | Los 20 documentos en Word |
+| `markdown` | Los mismos 20 documentos en texto |
 
-## Qué conviene decirle al agente en sus instrucciones
+## Cómo montar el agente en Copilot
+
+Estos pasos son para Agent Builder, en la pestaña **Configurar**. No hace falta poder subir documentos sueltos.
+
+1. Descarga `habilidad-ofertas-tecnicas-orvantia.zip` e `instrucciones-agente.txt`.
+2. En **Habilidades**, pulsa **Agregar** y sube el `.zip` tal cual, sin descomprimirlo.
+3. Copia todo el contenido de `instrucciones-agente.txt` en el campo **Instrucciones**. Ocupa menos de los 8.000 caracteres que admite.
+4. Puedes dejar **Conocimiento** vacío. Añadir la URL de este repositorio no estropea nada, pero tampoco hace falta: la habilidad ya lleva los documentos y Copilot solo encuentra las páginas web que Bing tiene indexadas.
+5. Apaga **Búsqueda en la Web**, para que no mezcle datos de otros fabricantes.
+
+Para comprobar que funciona, pregúntale: «¿Tenemos preparación por voz para un almacén de congelado? ¿Desde qué versión?». La respuesta correcta es sí, desde OrvaLog 7.1 (septiembre de 2025). Ese dato está en la habilidad y no en las instrucciones.
+
+Si tu versión permite subir archivos como conocimiento, también puedes usar los 20 Word en lugar de la habilidad. Elige una de las dos vías, para que el agente no encuentre todo repetido.
+
+> Si cambias un documento, cámbialo también dentro del `.zip` (carpeta `references`) y vuelve a subirlo al agente. La copia de la habilidad no se actualiza sola.
+
+## Reglas que ya llevan las instrucciones
 
 - La «Ficha interna de archivo» del final de cada oferta es de uso interno. Sirve para aprender de lo que funcionó, nunca para copiarla en un documento de cliente.
 - Las ofertas antiguas citan versiones que ya no son las vigentes. Para describir un producto manda la documentación de las carpetas `02` y `03`.
